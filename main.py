@@ -1,15 +1,24 @@
-for num in range(251):
-    if num <2 :
-        print(num, "- Not Prime")
-    else:
-        is_prime = True
+with open("prime_numbers.txt", "w") as file:
 
-        for i in range(2, num):
-            if num % i == 0:
-                is_prime = False
-                break
+    for num in range(251):
 
-        if is_prime:
-            print(num, "- Prime")
+        # Numbers less than 2 are not prime
+        if num < 2:
+            result = f"{num} - Not Prime"
+
         else:
-            print(num, "- Not Prime")        
+            is_prime = True
+
+            # Check if the number can be divided by any number before it
+            for i in range(2, num):
+                if num % i == 0:
+                    is_prime = False
+                    break
+
+            if is_prime:
+                result = f"{num} - Prime"
+            else:
+                result = f"{num} - Not Prime"
+
+        print(result)              # shows output in terminal
+        file.write(result + "\n")  # writes to txt file

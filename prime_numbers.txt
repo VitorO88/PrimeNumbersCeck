@@ -1,0 +1,251 @@
+0 - Not Prime
+1 - Not Prime
+2 - Prime
+3 - Prime
+4 - Not Prime
+5 - Prime
+6 - Not Prime
+7 - Prime
+8 - Not Prime
+9 - Not Prime
+10 - Not Prime
+11 - Prime
+12 - Not Prime
+13 - Prime
+14 - Not Prime
+15 - Not Prime
+16 - Not Prime
+17 - Prime
+18 - Not Prime
+19 - Prime
+20 - Not Prime
+21 - Not Prime
+22 - Not Prime
+23 - Prime
+24 - Not Prime
+25 - Not Prime
+26 - Not Prime
+27 - Not Prime
+28 - Not Prime
+29 - Prime
+30 - Not Prime
+31 - Prime
+32 - Not Prime
+33 - Not Prime
+34 - Not Prime
+35 - Not Prime
+36 - Not Prime
+37 - Prime
+38 - Not Prime
+39 - Not Prime
+40 - Not Prime
+41 - Prime
+42 - Not Prime
+43 - Prime
+44 - Not Prime
+45 - Not Prime
+46 - Not Prime
+47 - Prime
+48 - Not Prime
+49 - Not Prime
+50 - Not Prime
+51 - Not Prime
+52 - Not Prime
+53 - Prime
+54 - Not Prime
+55 - Not Prime
+56 - Not Prime
+57 - Not Prime
+58 - Not Prime
+59 - Prime
+60 - Not Prime
+61 - Prime
+62 - Not Prime
+63 - Not Prime
+64 - Not Prime
+65 - Not Prime
+66 - Not Prime
+67 - Prime
+68 - Not Prime
+69 - Not Prime
+70 - Not Prime
+71 - Prime
+72 - Not Prime
+73 - Prime
+74 - Not Prime
+75 - Not Prime
+76 - Not Prime
+77 - Not Prime
+78 - Not Prime
+79 - Prime
+80 - Not Prime
+81 - Not Prime
+82 - Not Prime
+83 - Prime
+84 - Not Prime
+85 - Not Prime
+86 - Not Prime
+87 - Not Prime
+88 - Not Prime
+89 - Prime
+90 - Not Prime
+91 - Not Prime
+92 - Not Prime
+93 - Not Prime
+94 - Not Prime
+95 - Not Prime
+96 - Not Prime
+97 - Prime
+98 - Not Prime
+99 - Not Prime
+100 - Not Prime
+101 - Prime
+102 - Not Prime
+103 - Prime
+104 - Not Prime
+105 - Not Prime
+106 - Not Prime
+107 - Prime
+108 - Not Prime
+109 - Prime
+110 - Not Prime
+111 - Not Prime
+112 - Not Prime
+113 - Prime
+114 - Not Prime
+115 - Not Prime
+116 - Not Prime
+117 - Not Prime
+118 - Not Prime
+119 - Not Prime
+120 - Not Prime
+121 - Not Prime
+122 - Not Prime
+123 - Not Prime
+124 - Not Prime
+125 - Not Prime
+126 - Not Prime
+127 - Prime
+128 - Not Prime
+129 - Not Prime
+130 - Not Prime
+131 - Prime
+132 - Not Prime
+133 - Not Prime
+134 - Not Prime
+135 - Not Prime
+136 - Not Prime
+137 - Prime
+138 - Not Prime
+139 - Prime
+140 - Not Prime
+141 - Not Prime
+142 - Not Prime
+143 - Not Prime
+144 - Not Prime
+145 - Not Prime
+146 - Not Prime
+147 - Not Prime
+148 - Not Prime
+149 - Prime
+150 - Not Prime
+151 - Prime
+152 - Not Prime
+153 - Not Prime
+154 - Not Prime
+155 - Not Prime
+156 - Not Prime
+157 - Prime
+158 - Not Prime
+159 - Not Prime
+160 - Not Prime
+161 - Not Prime
+162 - Not Prime
+163 - Prime
+164 - Not Prime
+165 - Not Prime
+166 - Not Prime
+167 - Prime
+168 - Not Prime
+169 - Not Prime
+170 - Not Prime
+171 - Not Prime
+172 - Not Prime
+173 - Prime
+174 - Not Prime
+175 - Not Prime
+176 - Not Prime
+177 - Not Prime
+178 - Not Prime
+179 - Prime
+180 - Not Prime
+181 - Prime
+182 - Not Prime
+183 - Not Prime
+184 - Not Prime
+185 - Not Prime
+186 - Not Prime
+187 - Not Prime
+188 - Not Prime
+189 - Not Prime
+190 - Not Prime
+191 - Prime
+192 - Not Prime
+193 - Prime
+194 - Not Prime
+195 - Not Prime
+196 - Not Prime
+197 - Prime
+198 - Not Prime
+199 - Prime
+200 - Not Prime
+201 - Not Prime
+202 - Not Prime
+203 - Not Prime
+204 - Not Prime
+205 - Not Prime
+206 - Not Prime
+207 - Not Prime
+208 - Not Prime
+209 - Not Prime
+210 - Not Prime
+211 - Prime
+212 - Not Prime
+213 - Not Prime
+214 - Not Prime
+215 - Not Prime
+216 - Not Prime
+217 - Not Prime
+218 - Not Prime
+219 - Not Prime
+220 - Not Prime
+221 - Not Prime
+222 - Not Prime
+223 - Prime
+224 - Not Prime
+225 - Not Prime
+226 - Not Prime
+227 - Prime
+228 - Not Prime
+229 - Prime
+230 - Not Prime
+231 - Not Prime
+232 - Not Prime
+233 - Prime
+234 - Not Prime
+235 - Not Prime
+236 - Not Prime
+237 - Not Prime
+238 - Not Prime
+239 - Prime
+240 - Not Prime
+241 - Prime
+242 - Not Prime
+243 - Not Prime
+244 - Not Prime
+245 - Not Prime
+246 - Not Prime
+247 - Not Prime
+248 - Not Prime
+249 - Not Prime
+250 - Not Prime
